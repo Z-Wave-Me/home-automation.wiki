@@ -6,4 +6,4 @@ Because of this different modules are able to emit messages with the same names 
 
 Every event message may be accompanied by any number of arguments (i.e. event “zway.structureUpdate” accompanied by the two arguments – changeType and deviceId).
 
-Developers can introduce their custom event messages to the system. In such case it is very recommended to pay attantion to the message name prefixes.
+Developers can introduce their custom event messages to the system. In such case it is very recommended to pay attention to the message name prefixes.
