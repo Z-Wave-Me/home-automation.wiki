@@ -18,6 +18,8 @@ We tend to the "clean trunk" tradition (which, however, may be not so clean some
 
 We also using `git-flow` in our development process.
 
+**Warning:** development code version absolutely should not be used in a real-life environment. This even may be dangerous or at least buggy.
+
 ## Installation
 
 Clonned or downloaded code should be moved (or symlinked) to the `automation` directory withing the `z-way-server` directory. Also, `z-way-server/htdocs/z-way-ha` directory should be symlinked to the `automation/htdocs`.
