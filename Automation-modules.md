@@ -14,7 +14,7 @@ Module meta-definition used by the AutomationController. Must be a valid JSON ob
 
   * `defaults` — Object, default module instance settings. This object will be patched with the particular config object from the controller's configuration and resulting object will be passed to the initializer.
 
-All configuration fields are required. Types of the object must equals definition in every case. For instance, if module doesn't export any metric corresponding key value should be and empty object “{}”.
+Configuration fields are required (if otherwise isn't pointed directly). Types of the object must equals definition in every case. For instance, if module doesn't export any metric corresponding key value should be and empty object “{}”.
 
 ## index.js
 
