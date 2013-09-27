@@ -4,13 +4,15 @@ Automation Module package consists of two files, in minimum: `index.js` which is
 
 Module meta-definition used by the AutomationController. Must be a valid JSON object with  this field (all of them are required):
 
-autoload — Boolean, defines will this module automatically instantiated during Home Automation startup.
+  * `autoload` — Boolean, defines will this module automatically instantiated during Home Automation startup.
 
-autoloadPriority — (optional) Integer, defines automatic module instantiation order (lower -- sooner, default is 1000).
+  * `autoloadPriority` — (optional) Integer, defines automatic module instantiation order (lower -- sooner, default is 1000).
 
-singleton — Boolean, defines this module can be instantiated more than one time or not.
+  * `skip` — (optional) Boolean, if true, module will not be automatically loaded if autoload is set.
 
-defaults — Object, default module instance settings. This object will be patched with the particular config object from the controller's configuration and resulting object will be passed to the initializer.
+  * `singleton` — Boolean, defines this module can be instantiated more than one time or not.
+
+  * `defaults` — Object, default module instance settings. This object will be patched with the particular config object from the controller's configuration and resulting object will be passed to the initializer.
 
 All configuration fields are required. Types of the object must equals definition in every case. For instance, if module doesn't export any metric corresponding key value should be and empty object “{}”.
 
