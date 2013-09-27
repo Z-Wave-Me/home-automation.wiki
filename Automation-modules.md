@@ -6,13 +6,11 @@ Module meta-definition used by the AutomationController. Must be a valid JSON ob
 
 autoload — Boolean, defines will this module automatically instantiated during Home Automation startup.
 
+autoloadPriority — (optional) Integer, defines automatic module instantiation order (lower -- sooner, default is 1000).
+
 singleton — Boolean, defines this module can be instantiated more than one time or not.
 
 defaults — Object, default module instance settings. This object will be patched with the particular config object from the controller's configuration and resulting object will be passed to the initializer.
-
-actions — Object, defines exported module instance actions. Object keys are the names of actions and values are meta-definitions of exported actions used by AutomationController and API webserver.
-
-metrics — Object, defines exported module metrics.
 
 All configuration fields are required. Types of the object must equals definition in every case. For instance, if module doesn't export any metric corresponding key value should be and empty object “{}”.
 
