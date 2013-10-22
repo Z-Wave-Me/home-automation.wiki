@@ -1,5 +1,3 @@
-# How to extend ZAutomation
-
 In case you want to extend ZAutomation you should author a module which
 (optionally) can register and expose some virtual devices and their widgets.
 
