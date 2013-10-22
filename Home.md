@@ -10,3 +10,11 @@
 * [[Automation Modules]]
 * [[Virtual Devices]]
 * [[Additional Javascript Routines]]
+
+* [[How to extend ZAutomation]]
+* [[How to create a module]]
+* [[How to create a virtual device]]
+* [[How to create a widget]]
+
+* [[CommonWidgets library]]
+* [[VDev types and subtypes]] (with their metrics and commands)
