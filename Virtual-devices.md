@@ -8,7 +8,7 @@ Any automation module can expose any number of Virtual Devices.
 
 To set bDev Metric value developer must call `setMetricValue()` method of the vDev instance. This method has two arguments – String “name” (which is name of the metric to change) and Mixed “value” (which is a new value of this metric).
 
-When metric value changes, vDev emits “metricUpdate.vDevId” message to the global event bus with two arguments (name & newValue). “vDevId” in that case is a unique Virtual Device identifier.
+When metric value changes, vDev emits “device.metricUpdated” message to the global event bus with 3 arguments (vDevId, name & newValue). “vDevId” in that case is a unique Virtual Device identifier.
 
 ## Vdev Commands (Actions)
 
