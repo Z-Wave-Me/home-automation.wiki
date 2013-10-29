@@ -22,7 +22,7 @@ We also using `git-flow` in our development process.
 
 ## Installation
 
-Clonned or downloaded code should be moved (or symlinked) to the `automation` directory withing the `z-way-server` directory. Also, `z-way-server/htdocs/z-way-ha` directory should be symlinked to the `automation/htdocs`.
+Cloned or downloaded code should be moved (or symlinked) to the `automation` directory withing the `z-way-server` directory. Also, `z-way-server/htdocs/z-way-ha` directory should be symlinked to the `automation/htdocs`.
 
 Ensure there is a
 
