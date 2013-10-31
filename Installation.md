@@ -4,7 +4,7 @@ Besides that, users can manually download and enable this engine. Moreover, this
 
 ## Release version
 
-Current production (release) version of the ZAutomation can be downloaded (or clonned via git) from the project's page on the GitHub: https://github.com/Z-Wave-Me/home-automation (master branch)
+Current production (release) version of the ZAutomation can be downloaded (or cloned via git) from the project's page on the GitHub: https://github.com/Z-Wave-Me/home-automation (master branch)
 
 To download as a .ZIP archive use the following url: https://github.com/Z-Wave-Me/home-automation/archive/develop.zip
 
