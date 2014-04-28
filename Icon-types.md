@@ -1,22 +1,22 @@
-battery
-heating
-motion
-energy
-water
-gas
-switch
-smoke
-door
-meter
-window
-light
-media
-blinds
-cooling
-co
-fan
-flood
-thermostat
-luminosity
-humidity
-temperature
+* battery
+* heating
+* motion
+* energy
+* water
+* gas
+* switch
+* smoke
+* door
+* meter
+* window
+* light
+* media
+* blinds
+* cooling
+* co
+* fan
+* flood
+* thermostat
+* luminosity
+* humidity
+* temperature
