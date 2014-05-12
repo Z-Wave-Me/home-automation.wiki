@@ -63,5 +63,4 @@ Every AutomationModule has a `controller` property which refers to the
 `AutomationController`'s singleton.
 
 In the example above, this reference used to get the virtual devices list and
-interate through it in case of searching for the virtual devices which
-type/subtype is "probe" and "battery" accordingly.
+interate through it in case of searching for the virtual devices type "battery".
