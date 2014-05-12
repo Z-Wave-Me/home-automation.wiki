@@ -1,6 +1,6 @@
 Automation modules are intended to incapsulate functionality of some kind, bind
 to the Event Bus to emit and response to events. Also only a module is able to
-spawn one or more virtual device instances.
+spawn one or more virtual devices.
 
 Every module has a folder named after the module itself under the `modules/`
 folder in the ZAutomation's code folder (typically: automation).
@@ -52,9 +52,10 @@ which will be requested at module's loading time.
 
     BatteryPolling.prototype.scanForBatteries = function () {
         var self = this;
-        return Object.keys(this.controller.devices).filter(function (vdevId) {
-            var vdev = self.controller.devices[vdevId];
-            return vdev.deviceType === "probe" && vdev.deviceSubType === "battery";
+        return this.controller.devices.filter(function (vDev) {
+            return vDev.get("deviceType") === "battery";
+        }).map(function(vDev) {
+            return vDev.id;
         });
     }
 
