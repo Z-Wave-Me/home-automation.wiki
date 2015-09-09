@@ -11,8 +11,8 @@ For example: the module named "BatteryPolling" resides in
 Minimal module consists of two files:
 
 * `index.js` which should setup a `_module` variable which should be a
-  reference to the module's class module.json` which defines module's meta
-* `information and default settings
+  reference to the module's class 
+* `module.json` which defines module's meta information and default settings
 
 ## Step 1. Provide an AutomationModule subclass
 
