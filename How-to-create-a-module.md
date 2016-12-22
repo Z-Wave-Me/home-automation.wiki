@@ -1,5 +1,5 @@
 Automation modules are intended to incapsulate functionality of some kind, bind
-to the Event Bus to emit and response to events. Also only a module is able to
+to the Event Bus to emit and respond to events. Also only a module is able to
 spawn one or more virtual devices.
 
 Every module has a folder named after the module itself under the `modules/`
@@ -29,13 +29,13 @@ Minimal module consists of two files:
     _module = BatteryPolling;
 
 Special function named `inherits` is a routine which creates a `super_`
-property thich is reference to the superclass and does other prototypal
+property which references the superclass and does other prototypal
 inheritance preparations.
 
 The last line of code exposes BatteryPolling class as a `_module` variable
 which will be requested at module's loading time.
 
-## Step 2. Define `.init` function
+## Step 2. Define `init` function
 
     // Init is a designated initializer and will be called once for each module's instance
     // at the end of the ZAutomation startup process
@@ -63,4 +63,4 @@ Every AutomationModule has a `controller` property which refers to the
 `AutomationController`'s singleton.
 
 In the example above, this reference used to get the virtual devices list and
-interate through it in case of searching for the virtual devices type "battery".
+iterate through it in case of searching for the virtual devices type "battery".
