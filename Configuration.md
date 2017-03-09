@@ -16,9 +16,7 @@ Both full and relative paths can be used here.
 
 Home Automation system itself configures in the config.json file placed in the HA root code folder and this file must consists a valid JSON object.
 
-Для удобства пользователя, с системой поставляется файл config-sample.json, который представляет собой минимально возможный файл настроек и может быть скопирован в config.json для начала работы.
-
-There is a `config-sample.json` file which is a sample configuration object and it can be copied to the `config.json` for beginning.
+For user convenience a config-sample.json is delivered with the system, which provides a minimal configuration and can be copied to config.json for further work.
 
 Top level of the configuration object consists of two keys:
 
